@@ -1,6 +1,6 @@
 ---
 title:  "6학기를 앞두고 5학기를 돌아보며!"
-excerpt: "6th Semster"
+excerpt: "5th Semster"
 
 categories:
   - Blog
