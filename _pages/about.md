@@ -53,6 +53,7 @@ Joyful coding! 🚀
 ---
 
 ### 🏆 Awards 
+- **2026.12** - Best Paper Award, *Software Engineering Society, KIISE*
 - **2024.06** – Best Paper Award, *Korea Computer Congress (KCC) 2024*  
 - **2024.06** – Top Prize, *TOPCIT Regular Evaluation*  
 - **Spring 2023, Fall 2023** – *Excellent TA Award* in HGU
