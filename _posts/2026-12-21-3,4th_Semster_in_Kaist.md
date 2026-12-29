@@ -1,6 +1,6 @@
 ---
 title:  "KAIST에서의 3,4학기를 돌아보며"
-excerpt: "My Second and the Last Year at KAIST"
+excerpt: "My Second and Last Year at KAIST"
 
 categories:
   - Blog
