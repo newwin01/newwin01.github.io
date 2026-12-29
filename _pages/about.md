@@ -66,7 +66,20 @@ Joyful coding! 🚀
 - **2023.03 - 2024.12** – National Science & Technology Scholarship  
 - **Spring 2022, Fall 2022, Spring 2023, Spring 2024, Fall 2024** – *Academic Excellence Scholarship* in HGU
 
----
+### 🛠️ Open Source Contributions
+
+- **GNU PSPP** (**fixed**)
+  - Fixed uninitialized pointer dereference, use-after-free, out-of-bounds read, and assertion failures: [#68909](https://savannah.gnu.org/bugs/?68909), [#68910](https://savannah.gnu.org/bugs/?68910), [#68911](https://savannah.gnu.org/bugs/?68911), [#68912](https://savannah.gnu.org/bugs/?68912), [#68913](https://savannah.gnu.org/bugs/?68913), [#68914](https://savannah.gnu.org/bugs/?68914), [#68915](https://savannah.gnu.org/bugs/?68915), [#68916](https://savannah.gnu.org/bugs/?68916)
+  - Contributed patches merged to master ([commits](https://github.com/fredowski/pspp/commits/master/?author=newwin01))
+- **SQLite** (**fixed**)
+  - CLI NULL pointer dereference in `.open --deserialize` ([Bug Forum](https://sqlite.org/bugs/info/4a5ca8d0693363ae8efb47fae7e80689445ac5ce3cc270208d9e49da3cdc1885), fixed in check-in [`83388772bd`](https://sqlite.org/src/info/83388772bd))
+- **NASM** 
+  - Heap-buffer-overflow read and NULL dereference segfault: [#343](https://github.com/netwide-assembler/nasm/issues/343), [#344](https://github.com/netwide-assembler/nasm/issues/344)
+- **TinyCC (TCC)** 
+  - Memory safety bugs (heap-buffer-overflow, out-of-range read, NULL dereference) reported to [tinycc-devel](https://lists.nongnu.org/archive/html/tinycc-devel/2026-11/threads.html) & [Savannah #67900](https://savannah.nongnu.org/bugs/?67900)
+- **GNU Bison**  
+  - Assertion failures in IELR and GLR parser generation reported to [bug-bison](https://lists.gnu.org/archive/html/bug-bison/2026-11/threads.html)
+
 
 ### 🔬 Projects  
 - **2024.03 ~ 2024.06** – [Handong Team Meeting Archiving and Exchange Web Platform](https://github.com/2024-SE-Project)
